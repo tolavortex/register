@@ -1,0 +1,7 @@
+{
+  "tola.is-cool.dev": {
+    "A": ["172.237.72.154"],
+    "CNAME": ["tolavortex.github.io"],
+    "MX": ["mx.tolavortex.com"]
+  }
+}
